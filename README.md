@@ -1,4 +1,5 @@
 # Steam Haptics Player
+[![steam-haptics-player](https://github.com/Pixel1011/SteamHapticsPlayer/actions/workflows/build.yml/badge.svg)](https://github.com/Pixel1011/SteamHapticsPlayer/actions/workflows/build.yml) ![GitHub Repo stars](https://img.shields.io/github/stars/Pixel1011/SteamHapticsPlayer?style=flat)
 
 This project allows stereo audio to be streamed from a file to the haptics of a Steam controller (2026), practically allowing anything to be played on it's haptic motors.
 
