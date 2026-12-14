@@ -3,10 +3,14 @@
         {
             "name": "Win32",
             "includePath": [
-                "${workspaceFolder}/**",
+                "${workspaceFolder}/featureReportTestSrc/**",
+                "${workspaceFolder}/TritonLib/**",
+                "${workspaceFolder}/sharedSrc/**",
+                "${workspaceFolder}/rangeSrc/**",
+                "${workspaceFolder}/playPCMSrc/**",
+                "${workspaceFolder}/measureSrc/**",
                 "C:/msys64/ucrt64/include/hidapi/**",
-                "C:/msys64/ucrt64/include/**",
-                "${workspaceFolder}/sharedSrc"
+                "C:/msys64/ucrt64/include/**"
             ],
             "defines": [
                 "_DEBUG",

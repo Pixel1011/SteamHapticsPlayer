@@ -103,7 +103,8 @@ int runPlayer(const Args& args) {
   int timescale = 1;
   if (mode == TritonPCMMode::Khz8_16Bit) timescale = 2;
   do {
-    c->playStereoAudio(const_cast<uint8_t*>(data), aou.fileSize, mode, [&](int step, int* readPointer) {
+    c->playStereoAudio(const_cast<uint8_t*>(data), aou.fileSize, mode, [&](int step, int* readPointer, int err) {
+      if (err < 0) break;
       if (!progress) {
         progress.emplace(aou.fileSize, &start, step, Utils::Mode::TIME);
         progress->setTimescale(timescale);

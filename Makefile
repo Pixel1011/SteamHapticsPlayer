@@ -21,10 +21,11 @@ release: all
 CXXFLAGS = -std=c++20 -Wall -Werror
 DEBUG_FLAGS = -g -Og
 # -Os results in linker error regarding std::basic_string ???? but -O2 compiles and works fine???? - only on windows msy2 tho
-RELEASE_FLAGS = -O2
+RELEASE_FLAGS = -O2 -flto -ffunction-sections -fdata-sections -DNDEBUG
 
 ifeq ($(filter release,$(MAKECMDGOALS)), release)
   CXXFLAGS += $(RELEASE_FLAGS)
+	LDFLAGS += -flto -Wl,--gc-sections
 else
   CXXFLAGS += $(DEBUG_FLAGS)
 endif
